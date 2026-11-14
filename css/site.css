@@ -332,6 +332,10 @@
   .vg-result + .vg-result { margin-top: 10px; }
   .card.in .vg-round .vg-result + .vg-result, .card.in .vg-round .vg-result + .vg-result .vg-stamp { animation-delay: 2.4s; }
   .vg-stamp { font-family: var(--sans); font-weight: 700; font-size: 1.5rem; color: var(--accent-ink); line-height: 1; display: inline-block; }
+  .vg-stamp.silver { color: var(--ink); display: inline-flex; align-items: center; gap: 8px; }
+  .vg-medal { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; font-size: .95rem; color: #2b2f36;
+    background: radial-gradient(circle at 35% 30%, #fbfcfd, #c3c8cf 55%, #8e959e); border: 1px solid #7d848d;
+    box-shadow: inset 0 0 0 3px rgba(255,255,255,.35), 0 1px 2px rgba(0,0,0,.25); }
   .vg-stamp small { font-size: .8rem; font-weight: 600; color: var(--ink-3); }
   .vg-line { font-size: .9rem; color: var(--ink); }
   .vg-line b { color: var(--accent-ink); }
