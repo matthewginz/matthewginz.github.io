@@ -329,6 +329,8 @@
   .vg-seats li { padding: 7px 0; border-radius: 3px; background: var(--surface-2); color: var(--ink-3); border: 1px solid var(--rule-soft); }
   .vg-seats li.us { background: var(--accent-bg); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 25%, transparent); }
   .vg-result { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+  .vg-result + .vg-result { margin-top: 10px; }
+  .card.in .vg-round .vg-result + .vg-result, .card.in .vg-round .vg-result + .vg-result .vg-stamp { animation-delay: 2.4s; }
   .vg-stamp { font-family: var(--sans); font-weight: 700; font-size: 1.5rem; color: var(--accent-ink); line-height: 1; display: inline-block; }
   .vg-stamp small { font-size: .8rem; font-weight: 600; color: var(--ink-3); }
   .vg-line { font-size: .9rem; color: var(--ink); }
