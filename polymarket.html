@@ -246,6 +246,10 @@
     @keyframes dash { to { stroke-dashoffset: 0; } }
   }
 
+  .swipe-hint { display: none; }
+  @media (max-width: 720px) {
+    .swipe-hint { display: block; font-size: 12px; color: var(--ink-3); margin: 0 0 8px; }
+  }
   @media (max-width: 560px) {
     .wrap { padding: 0 18px 72px; }
     header { padding: 44px 0 32px; }
@@ -308,6 +312,7 @@
       lifecycle and by trust boundary, not lumped into one store — that split is
       the design.
     </p>
+    <p class="swipe-hint">swipe the diagram sideways →</p>
     <div class="schematic">
       <svg viewBox="0 0 720 430" role="img" aria-label="Three public APIs feed scheduled collectors, which write a small live database and several separate research databases. The live database plus a verify-and-archive step feed a cold archive and a single public export. The research databases have no path to the public export.">
         <defs>
@@ -382,8 +387,7 @@
         Solid = written every run. The account ledger and the archive chain are
         the only route to a published result; the research databases never reach
         it. The live DB dropped from 445&nbsp;MB to 760&nbsp;KB the day tick
-        history moved to the cold archive — it's grown since as the account's
-        still-private, ongoing trading keeps using the same ledger file.
+        history moved to the cold archive.
       </p>
     </div>
   </section>
